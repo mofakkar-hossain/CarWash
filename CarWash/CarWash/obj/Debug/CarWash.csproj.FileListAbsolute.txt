@@ -1,0 +1,32 @@
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\bin\Debug\CarWash.exe.config
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\bin\Debug\CarWash.exe
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\bin\Debug\CarWash.pdb
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.csproj.AssemblyReference.cache
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.Properties.Resources.resources
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.csproj.GenerateResource.cache
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.csproj.CoreCompileInputs.cache
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.exe
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.pdb
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.LoginForm.resources
+C:\Users\hossa\OneDrive\Desktop\C# Project\CarWash\CarWash\obj\Debug\CarWash.SplashForm.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\bin\Debug\CarWash.exe.config
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\bin\Debug\CarWash.exe
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\bin\Debug\CarWash.pdb
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.csproj.AssemblyReference.cache
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.Properties.Resources.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.csproj.GenerateResource.cache
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.csproj.CoreCompileInputs.cache
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.exe
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.pdb
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.FormLogin.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.FormSplash.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.FormAdminDashboard.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.FormEmployeeDashboard.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.UserControlAdminDashboard.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.UserControlAdminEmployees.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.UserControlAdminHistory.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.UserControlAdminServices.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.UserControlEmployeeDashboard.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.UserControlEmployeeHistory.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.UserControlEmployeeServices.resources
+C:\Users\hossa\OneDrive\Desktop\Shine & Sparkle\CarWash\CarWash\obj\Debug\CarWash.FormCart.resources

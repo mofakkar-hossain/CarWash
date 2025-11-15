@@ -1,0 +1,420 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|c:\\users\\hossa\\onedrive\\desktop\\shine \u0026 sparkle\\carwash\\carwash\\formcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|c:\\users\\hossa\\onedrive\\desktop\\shine \u0026 sparkle\\carwash\\carwash\\usercontrolemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontrolemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontrolemployeehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontrolemployeehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontrolemployeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontrolemployeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladminhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladminhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladminemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladminemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formemployeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formemployeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formemployeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formemployeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontrolemployeehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontrolemployeehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladminemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladminemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\formsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\formsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontroladminhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontroladminhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\carwash\\usercontrolemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE1EA01-4829-4E0C-AEFB-04A84D436D27}|CarWash\\CarWash.csproj|solutionrelative:carwash\\usercontrolemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 264,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormEmployeeDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormEmployeeDashboard.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormEmployeeDashboard.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormEmployeeDashboard.cs",
+              "RelativeToolTip": "CarWash\\FormEmployeeDashboard.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAA8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T20:39:56.983Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormAdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormAdminDashboard.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormAdminDashboard.cs",
+              "RelativeToolTip": "CarWash\\FormAdminDashboard.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAwwCEAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T17:34:47.232Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserControlEmployeeServices.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeServices.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlEmployeeServices.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeServices.cs [Design]",
+              "RelativeToolTip": "CarWash\\UserControlEmployeeServices.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T08:43:52.014Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserControlAdminServices.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminServices.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminServices.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminServices.cs",
+              "RelativeToolTip": "CarWash\\UserControlAdminServices.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAAEEAAABrAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T07:07:44.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserControlAdminServices.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminServices.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminServices.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminServices.cs [Design]",
+              "RelativeToolTip": "CarWash\\UserControlAdminServices.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T07:07:40.283Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserControlAdminEmployees.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminEmployees.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminEmployees.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminEmployees.cs",
+              "RelativeToolTip": "CarWash\\UserControlAdminEmployees.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAAAFkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T06:04:38.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserControlAdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminDashboard.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminDashboard.cs",
+              "RelativeToolTip": "CarWash\\UserControlAdminDashboard.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAqwBYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T06:04:20.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserControlEmployeeHistory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeHistory.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlEmployeeHistory.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeHistory.cs [Design]",
+              "RelativeToolTip": "CarWash\\UserControlEmployeeHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T21:41:03.004Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserControlEmployeeHistory.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeHistory.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlEmployeeHistory.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeHistory.cs",
+              "RelativeToolTip": "CarWash\\UserControlEmployeeHistory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACgAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T04:22:26.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserControlAdminHistory.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminHistory.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminHistory.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminHistory.cs",
+              "RelativeToolTip": "CarWash\\UserControlAdminHistory.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAACMAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T04:15:38.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormSplash.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormSplash.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormSplash.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormSplash.cs",
+              "RelativeToolTip": "CarWash\\FormSplash.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T22:56:04.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormCart.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormCart.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormCart.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormCart.cs [Design]",
+              "RelativeToolTip": "CarWash\\FormCart.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T21:52:04.955Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormEmployeeDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormEmployeeDashboard.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormEmployeeDashboard.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormEmployeeDashboard.cs [Design]",
+              "RelativeToolTip": "CarWash\\FormEmployeeDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T21:18:11.013Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormAdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormAdminDashboard.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormAdminDashboard.cs [Design]",
+              "RelativeToolTip": "CarWash\\FormAdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T16:39:54.432Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserControlAdminEmployees.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminEmployees.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminEmployees.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminEmployees.cs [Design]",
+              "RelativeToolTip": "CarWash\\UserControlAdminEmployees.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T21:39:01.892Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserControlEmployeeServices.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeServices.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlEmployeeServices.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeServices.cs",
+              "RelativeToolTip": "CarWash\\UserControlEmployeeServices.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAmwEUAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T00:17:56.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormLogin.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormLogin.cs",
+              "RelativeToolTip": "CarWash\\FormLogin.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAowFEAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T19:33:50.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserControlAdminHistory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminHistory.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminHistory.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminHistory.cs [Design]",
+              "RelativeToolTip": "CarWash\\UserControlAdminHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T21:39:27.503Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\Program.cs",
+              "RelativeDocumentMoniker": "CarWash\\Program.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\Program.cs",
+              "RelativeToolTip": "CarWash\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-06T23:05:43.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserControlEmployeeDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeDashboard.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlEmployeeDashboard.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlEmployeeDashboard.cs [Design]",
+              "RelativeToolTip": "CarWash\\UserControlEmployeeDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T21:40:05.615Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserControlAdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminDashboard.cs",
+              "RelativeDocumentMoniker": "CarWash\\UserControlAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\UserControlAdminDashboard.cs [Design]",
+              "RelativeToolTip": "CarWash\\UserControlAdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T21:37:42.311Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\DataAccess.cs",
+              "RelativeDocumentMoniker": "CarWash\\DataAccess.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\DataAccess.cs",
+              "RelativeToolTip": "CarWash\\DataAccess.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T21:49:48.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormSplash.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormSplash.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormSplash.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormSplash.cs [Design]",
+              "RelativeToolTip": "CarWash\\FormSplash.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T17:35:30.596Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormLogin.cs",
+              "RelativeDocumentMoniker": "CarWash\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\hossa\\OneDrive\\Desktop\\Shine \u0026 Sparkle\\CarWash\\CarWash\\FormLogin.cs [Design]",
+              "RelativeToolTip": "CarWash\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-06T23:11:27.667Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
